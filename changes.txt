@@ -1,5 +1,71 @@
-=== Изменения базы pc-games: 2026-11-28 02:20:46 ===
-Всего игр в базе: 5162
-Добавлено новых: 0
-Обновлено раздач: 0
-Дообогащено метаданными: 97
+=== Изменения базы pc-games: 2026-11-30 02:01:48 ===
+Всего игр в базе: 5219
+Добавлено новых: 57
+Обновлено раздач: 37
+Дообогащено метаданными: 100
+
+--- Новые раздачи [portable] ---
+  + [Новинки] The Cozy Board Game Shop: Tidy Up (355.3 MB) - t=6944410
+  + [Новинки] john gleep (411.2 MB) - t=6943415
+  + [Новинки] Obey Me! Sinner's Choice: Lucifer (3.16 GB) - t=6944403
+  + [Новинки] Shark Mart (3.44 GB) - t=6943911
+  + [Новинки] Voodoo Fishin' (6.89 GB) - t=6943986
+  + [Новинки] Aksun (3.57 GB) - t=6944074
+  + [Новинки] Paid Parking Simulator (2.89 GB) - t=6944078
+  + [Новинки] Mapping Creator (471.4 MB) - t=6944080
+  + [Новинки] Pill and Chill (303 MB) - t=6944081
+  + [Новинки] Am I Nima (3.48 GB) - t=6944083
+  + [Новинки] The False Alice -Retold Tale- (4.28 GB) - t=6944085
+  + [Новинки] Slice of Fortune (265.3 MB) - t=6944091
+  + [Новинки] Your party died again (217.4 MB) - t=6944092
+  + [Новинки] Fleshborn (323.8 MB) - t=6944109
+  + [Новинки] Grave Mistakes (3.47 GB) - t=6943868
+  + [Новинки] Me and You (594.1 MB) - t=6943892
+  + [Новинки] MeowFactory / МурЗавод (3.61 GB) - t=6943975
+  + [Новинки] Отголоски Белла / The Bell Echoes (8.9 GB) - t=6943745
+  + [Новинки] Fish It!: Sort the Aquarium Shop (1.23 GB) - t=6943471
+  + [Новинки] Reshine (4.75 GB) - t=6943449
+  + [Новинки] Rekindled: Cozy Tavern Life (4.61 GB) - t=6943379
+  + [Новинки] Appulse (1.24 GB) - t=6943483
+  + [Новинки] Mirklurk: Every Step Matters (487.7 MB) - t=6942963
+  + [Новинки] Cult of PiN (208.2 MB) - t=6943408
+  + [Новинки] Clicky Islands (175.8 MB) - t=6942961
+  + [Новинки] Widget Idle (361.6 MB) - t=6942956
+  + [Новинки] Eletta (932.1 MB) - t=6943007
+  + [Экшены от первого лица] Out of Action (1.43 GB) - t=6943828
+  + [Ролевые игры] The Temple of Elemental Evil (2.22 GB) - t=6865289
+  + [Ролевые игры] Fields of Mistria (628.1 MB) - t=6893221
+  ... и ещё 27 раздач
+
+--- Обновлённые раздачи ---
+  ~ [Симуляторы] No Asteroids (538.1 MB) - t=6942636
+  ~ [Новинки] derelikt (482.6 MB) - t=6938851
+  ~ [Новинки] Saloon Simulator (9.94 GB) - t=6934065
+  ~ [Симуляторы] PC Store Together (1.96 GB) - t=6942705
+  ~ [Новинки] Void/Breaker (13.01 GB) - t=6933093
+  ~ [Новинки] Slotbound (161 MB) - t=6938003
+  ~ [Новинки] Underkeep (398.2 MB) - t=6933778
+  ~ [Стратегии в реальном времени] Here Comes the Horde (240.3 MB) - t=6939294
+  ~ [Новинки] It Thinks! - Build Your Own GPU (181.7 MB) - t=6940816
+  ~ [Симуляторы] Desert Cleaner (122.2 MB) - t=6941652
+  ~ [Новинки] The Cozy Funemployment (129.9 MB) - t=6941590
+  ~ [Ролевые игры] Dungeonbound (305.2 MB) - t=6938956
+  ~ [Новинки] One Fenix Down (1.65 GB) - t=6940508
+  ~ [Экшены от первого лица] Arma Reforger (27.66 GB) - t=6454152
+  ~ [Ролевые игры] Undertale (179.4 MB) - t=6464989
+  ~ [Ролевые игры] Fuga: Melodies of Steel 3 (3.59 GB) - t=6698843
+  ~ [Ролевые игры] Melvor Idle 2: A RuneScape Adventure (680.7 MB) - t=6939181
+  ~ [Стратегии в реальном времени] Zombies Aren't Real (255.5 MB) - t=6938047
+  ~ [Стратегии в реальном времени] Kingdom Rush 6: Genesis TD (1.24 GB) - t=6913997
+  ~ [Стратегии в реальном времени] Master of Command (7.74 GB) - t=6764289
+  ~ [Пошаговые стратегии] Dicevaders (385.9 MB) - t=6916280
+  ~ [Пошаговые стратегии] Dominions 6 - Rise of the Pantokrator (690.8 MB) - t=6890717
+  ~ [Пошаговые стратегии] Stolen Realm (5.49 GB) - t=6522225
+  ~ [Пошаговые стратегии] Abalon: Roguelike Tactics CCG (144 MB) - t=6862893
+  ~ [Пошаговые стратегии] Villages and Dungeons (200.5 MB) - t=6807467
+  ~ [Приключения и квесты] Crack (960.4 MB) - t=6928548
+  ~ [Приключения и квесты] Dreadmoor (6.32 GB) - t=6935488
+  ~ [Симуляторы] On The Train (10.02 GB) - t=6941891
+  ~ [Симуляторы] Sunkenland (17.15 GB) - t=6896471
+  ~ [Симуляторы] Oxygen Not Included (3.04 GB) - t=6700426
+  ... и ещё 7 раздач
