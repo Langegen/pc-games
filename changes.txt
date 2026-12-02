@@ -1,38 +1,62 @@
-=== Изменения базы pc-games: 2026-12-01 02:01:39 ===
-Всего игр в базе: 5238
-Добавлено новых: 19
-Обновлено раздач: 10
+=== Изменения базы pc-games: 2026-12-02 02:01:59 ===
+Всего игр в базе: 5275
+Добавлено новых: 37
+Обновлено раздач: 22
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Winx Club: Moonlight Quest (7.1 GB) - t=6945213
-  + [Новинки] Carnival: Tidy Up! (927.1 MB) - t=6945065
-  + [Новинки] Um Al-Saaf (2.82 GB) - t=6945069
-  + [Новинки] Just Weeding (863.3 MB) - t=6945075
-  + [Новинки] Catalyst Core (180.9 MB) - t=6945076
-  + [Новинки] Mayhem Duck Simulator (1.56 GB) - t=6945060
-  + [Новинки] No Alibi (280.9 MB) - t=6945059
-  + [Новинки] Golfcremental (162.3 MB) - t=6945054
-  + [Ролевые игры] GrimKeep (585.7 MB) - t=6945403
-  + [Пошаговые стратегии] Near Mint (445.8 MB) - t=6945078
-  + [Симуляторы] MatchMaker95 - A Programming Simulator (306.8 MB) - t=6945500
-  + [Симуляторы] A Sector Darkly (1.04 GB) - t=6945497
-  + [Симуляторы] Punch Through (341.3 MB) - t=6945496
-  + [Симуляторы] Car Flipper (12.37 GB) - t=6945488
-  + [Симуляторы] Ale and Tale Tavern (2.2 GB) - t=6570356
-  + [Симуляторы] PAYDIRT (820.2 MB) - t=6945309
-  + [Симуляторы] Orion Blue (1.65 GB) - t=6945299
-  + [Симуляторы] Police Chief Simulator (16.2 GB) - t=6910145
-  + [Аркады] Pass the Fear (2.75 GB) - t=6886239
+  + [Новинки] Round and Round Inc. (172.1 MB) - t=6945834
+  + [Новинки] lucky me (37.8 GB) - t=6945512
+  + [Новинки] TCG Shop Life (1.71 GB) - t=6945753
+  + [Новинки] Wizdom Academy (2.83 GB) - t=6945530
+  + [Новинки] Dome RPG (611.3 MB) - t=6945516
+  + [Новинки] LLM Tycoon (355.3 MB) - t=6945514
+  + [Новинки] Astral Throne II: Age of the Phoenix (2.26 GB) - t=6945511
+  + [Новинки] Zombie Fish Tank (937.9 MB) - t=6945508
+  + [Новинки] The Longest Sword (100.9 MB) - t=6945504
+  + [Ролевые игры] Lord of Undead (4.17 GB) - t=6945924
+  + [Ролевые игры] Lords of the Fallen (33.1 GB) - t=6421573
+  + [Ролевые игры] Grim Dawn (20.66 GB) - t=6885793
+  + [Ролевые игры] Expeditions: Samurai (7.04 GB) - t=6892229
+  + [Ролевые игры] Banquet for Fools (28.94 GB) - t=6825920
+  + [Стратегии в реальном времени] Hull Rupture (686.6 MB) - t=6945918
+  + [Стратегии в реальном времени] Dawn of Defense (1.68 GB) - t=6945915
+  + [Приключения и квесты] Hela: of Mice and Magic (11.39 GB) - t=6945933
+  + [Симуляторы] Anvilia (3.2 GB) - t=6945930
+  + [Симуляторы] Worm Capitalist (392.3 MB) - t=6945928
+  + [Симуляторы] Scrapscrap (1.57 GB) - t=6945925
+  + [Симуляторы] Clear the Snow (13.96 GB) - t=6945923
+  + [Симуляторы] Kessler: Orbital Incremental (134.9 MB) - t=6945919
+  + [Симуляторы] TCG Card Shop Simulator (4.71 GB) - t=6577683
+  + [Симуляторы] Auto Mechanic Tidy Up (1.03 GB) - t=6945793
+  + [Симуляторы] Trafficity (1014.5 MB) - t=6945758
+  + [Симуляторы] OHV (3.98 GB) - t=6881743
+  + [Симуляторы] Rise of Piracy (27.4 GB) - t=6821736
+  + [Симуляторы] Pro Cycling Manager 26 (33.15 GB) - t=6871136
+  + [Симуляторы] Paralives (6.14 GB) - t=6862818
+  + [Симуляторы] Lou's Lagoon (9.35 GB) - t=6900623
+  ... и ещё 7 раздач
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] monomoon (266.6 MB) - t=6937359
-  ~ [Экшены от третьего лица] Deep Rock Galactic: Survivor (3.47 GB) - t=6852647
-  ~ [Экшены от третьего лица] Scott Pilgrim EX (757.3 MB) - t=6825790
-  ~ [Экшены от третьего лица] Clone Drone in the Danger Zone (1.92 GB) - t=6862405
-  ~ [Экшены от первого лица] White Knuckle (1.6 GB) - t=6680267
-  ~ [Стратегии в реальном времени] Gold Gold Adventure Gold (2.02 GB) - t=6730072
-  ~ [Приключения и квесты] Arctic Drive (6.38 GB) - t=6943267
-  ~ [Приключения и квесты] Well Dweller (845.2 MB) - t=6912492
-  ~ [Симуляторы] Groundwork Simulator (4.17 GB) - t=6939507
-  ~ [Симуляторы] Find The Needle (2.12 GB) - t=6934017
+  ~ [Новинки] Am I Nima (3.48 GB) - t=6944083
+  ~ [Экшены от третьего лица] Risk of Rain 2 (3.32 GB) - t=6934968
+  ~ [Экшены от третьего лица] Icarus (49.66 GB) - t=6590097
+  ~ [Экшены от третьего лица] Halloween: The Game (31.83 GB) - t=6904199
+  ~ [Экшены от третьего лица] Half Sword (11.67 GB) - t=6809915
+  ~ [Экшены от третьего лица] Aliens: Fireteam Elite 2 (29.41 GB) - t=6899825
+  ~ [Экшены от первого лица] Valor Mortis (44.36 GB) - t=6922357
+  ~ [Экшены от первого лица] Pax Autocratica (29.2 GB) - t=6893495
+  ~ [Экшены от первого лица] Ground Branch (41.04 GB) - t=6883022
+  ~ [Ролевые игры] Enshrouded (49.05 GB) - t=6515577
+  ~ [Ролевые игры] Titan Quest II (2) (29.55 GB) - t=6726902
+  ~ [Ролевые игры] Sacred 2 Remaster (18.36 GB) - t=6771235
+  ~ [Ролевые игры] Frosthaven (36.3 GB) - t=6923119
+  ~ [Стратегии в реальном времени] The Scouring (1013.6 MB) - t=6733101
+  ~ [Стратегии в реальном времени] Strategos (15.53 GB) - t=6806646
+  ~ [Стратегии в реальном времени] Company of Heroes 3 (36.01 GB) - t=6779206
+  ~ [Пошаговые стратегии] Dominions 6 - Rise of the Pantokrator (690.8 MB) - t=6890717
+  ~ [Пошаговые стратегии] Zephon (8.74 GB) - t=6597292
+  ~ [Приключения и квесты] Lay of the Land (2.32 GB) - t=6842399
+  ~ [Приключения и квесты] Cairn (12.26 GB) - t=6809384
+  ~ [Симуляторы] PAYDIRT (836.5 MB) - t=6945309
+  ~ [Симуляторы] Quarantine Zone: The Last Check (18.89 GB) - t=6801439
