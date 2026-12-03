@@ -21,7 +21,7 @@
     "slug": "arcade",
     "parent": null,
     "is_retro": false,
-    "games_count": 549
+    "games_count": 550
   },
   {
     "id": "959",
@@ -45,7 +45,7 @@
     "slug": "new",
     "parent": null,
     "is_retro": false,
-    "games_count": 151
+    "games_count": 153
   },
   {
     "id": "2115",
@@ -61,7 +61,7 @@
     "slug": "adventure",
     "parent": null,
     "is_retro": false,
-    "games_count": 563
+    "games_count": 567
   },
   {
     "id": "52",
@@ -77,7 +77,7 @@
     "slug": "simulators",
     "parent": null,
     "is_retro": false,
-    "games_count": 622
+    "games_count": 630
   },
   {
     "id": "2187",
