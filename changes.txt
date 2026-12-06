@@ -1,5 +1,65 @@
-=== Изменения базы pc-games: 2026-12-05 02:21:19 ===
-Всего игр в базе: 5290
-Добавлено новых: 0
-Обновлено раздач: 0
-Дообогащено метаданными: 97
+=== Изменения базы pc-games: 2026-12-06 02:01:23 ===
+Всего игр в базе: 5328
+Добавлено новых: 38
+Обновлено раздач: 25
+Дообогащено метаданными: 100
+
+--- Новые раздачи [portable] ---
+  + [Новинки] Lost Bitcoin (710.4 MB) - t=6947171
+  + [Новинки] Quadrillion Carrots (2 GB) - t=6947165
+  + [Новинки] Roll for Order: Sort Every Set! (4.3 GB) - t=6947071
+  + [Новинки] Dumpster Gang (996.6 MB) - t=6947036
+  + [Новинки] Book Nook (2.83 GB) - t=6947048
+  + [Новинки] Edge of Memories (51.52 GB) - t=6946501
+  + [Ролевые игры] AetherCycle (41.79 GB) - t=6947117
+  + [Ролевые игры] Echoes of Mystralia (6.49 GB) - t=6893952
+  + [Ролевые игры] Minecraft Dungeons II (2) (10.19 GB) - t=6916128
+  + [Стратегии в реальном времени] Cannon Keep (532.3 MB) - t=6947659
+  + [Пошаговые стратегии] Sakura Arms ~Radiant Duels~ (2.25 GB) - t=6947146
+  + [Приключения и квесты] Escape Simulator 2 (15.95 GB) - t=6763958
+  + [Приключения и квесты] Outbound (14.66 GB) - t=6857374
+  + [Приключения и квесты] The Adventures of Elliot: The Millennium Tales (17.47 GB) - t=6919649
+  + [Симуляторы] KOTAMON: My Sis Found A Super-Rare Card In Her Cereal Box, So I Became A Garbage Man To Find The Entire Collection And Earn $1,000,000 (1009.8 MB) - t=6898412
+  + [Симуляторы] Star Trucker (5.74 GB) - t=6569669
+  + [Симуляторы] Nuclear Option (2.34 GB) - t=6457658
+  + [Симуляторы] Barotrauma (3.63 GB) - t=6336457
+  + [Симуляторы] Farmer's Diary (6.15 GB) - t=6947107
+  + [Симуляторы] Horsey Game (37.8 MB) - t=6845812
+  + [Симуляторы] Dirt Town (320 MB) - t=6947017
+  + [Симуляторы] PowerWash Simulator 2 (12.1 GB) - t=6762079
+  + [Симуляторы] Truck World: Australia (37.56 GB) - t=6933397
+  + [Симуляторы] Blind Descent (28.59 GB) - t=6946515
+  + [Симуляторы] The Last Caretaker (18.43 GB) - t=6808904
+  + [Симуляторы] All Will Fall (3.99 GB) - t=6840468
+  + [Симуляторы] Ride 6 (57.58 GB) - t=6815960
+  + [Симуляторы] Iron Nest: Heavy Turret Simulator (3.7 GB) - t=6891682
+  + [Симуляторы] Inzoi (39.12 GB) - t=6668672
+  + [Аркады] Shard Squad (236.4 MB) - t=6771496
+  ... и ещё 8 раздач
+
+--- Обновлённые раздачи ---
+  ~ [Аркады] korridor (621.7 MB) - t=6941233
+  ~ [Новинки] Survival Log (4.49 GB) - t=6938426
+  ~ [Ролевые игры] GrimKeep (586.5 MB) - t=6945403
+  ~ [Экшены от третьего лица] Icarus (49.66 GB) - t=6590097
+  ~ [Экшены от третьего лица] Cronos: The New Dawn (24.79 GB) - t=6739914
+  ~ [Экшены от третьего лица] Mindseye (55.07 GB) - t=6705010
+  ~ [Экшены от первого лица] Killer Bean (18.19 GB) - t=6868758
+  ~ [Экшены от первого лица] Forever Skies (23.37 GB) - t=6378449
+  ~ [Экшены от первого лица] Ready or Not (52.24 GB) - t=6844089
+  ~ [Ролевые игры] Frosthaven (36.31 GB) - t=6923119
+  ~ [Ролевые игры] Dune: Awakening (45.42 GB) - t=6910216
+  ~ [Ролевые игры] Melvor Idle 2: A RuneScape Adventure (699.3 MB) - t=6939181
+  ~ [Стратегии в реальном времени] Workers and Resources: Soviet Republic (8.59 GB) - t=6079391
+  ~ [Стратегии в реальном времени] Strategos (15.54 GB) - t=6806646
+  ~ [Стратегии в реальном времени] Crusader Kings III (3) (7.96 GB) - t=6589065
+  ~ [Пошаговые стратегии] Vultures - Scavengers of Death (1.21 GB) - t=6858600
+  ~ [Приключения и квесты] Nivalis Nights (29.06 GB) - t=6915847
+  ~ [Симуляторы] Oxygen Not Included (3.04 GB) - t=6700426
+  ~ [Симуляторы] Subnautica 2 (16.89 GB) - t=6857785
+  ~ [Симуляторы] StarSand Island (9.7 GB) - t=6815746
+  ~ [Симуляторы] Apotheosis Engine (129.6 MB) - t=6937752
+  ~ [Симуляторы] Car Dealer Simulator (20.09 GB) - t=6780004
+  ~ [Симуляторы] Family Time (512.3 MB) - t=6915881
+  ~ [Автосимуляторы и гонки] CarX Drift Racing Online (1.17 GB) - t=5484322
+  ~ [Логические игры] Black Jacket (2.01 GB) - t=6857871
