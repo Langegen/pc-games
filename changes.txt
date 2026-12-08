@@ -1,19 +1,31 @@
-=== Изменения базы pc-games: 2026-12-07 02:01:10 ===
-Всего игр в базе: 5334
-Добавлено новых: 6
-Обновлено раздач: 4
-Дообогащено метаданными: 100
+=== Изменения базы pc-games: 2026-12-08 02:06:33 ===
+Всего игр в базе: 5349
+Добавлено новых: 15
+Обновлено раздач: 7
+Дообогащено метаданными: 99
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Sailwind (4.66 GB) - t=6948236
-  + [Новинки] Put Your Toys Away Together! (2.26 GB) - t=6948102
-  + [Ролевые игры] Snake Eyes Dungeon (17.2 MB) - t=6948036
-  + [Симуляторы] Carmageddon: Rogue Shift (32.88 GB) - t=6813214
-  + [Хорроры] Echoes of the Livin (34.43 GB) - t=6948064
-  + [Логические игры] Relight (83.8 MB) - t=6947540
+  + [Новинки] Unharvest (387.7 MB) - t=6948726
+  + [Новинки] Jibbers (4.89 GB) - t=6948696
+  + [Новинки] Oomi’s Nook (2.59 GB) - t=6948652
+  + [Новинки] The Regreening (2.19 GB) - t=6948602
+  + [Новинки] A Game About Digging A Hole™ Together (957.4 MB) - t=6948597
+  + [Экшены от третьего лица] Trollheim: Gnomes (9.58 GB) - t=6948783
+  + [Симуляторы] Last Breath (17.23 GB) - t=6948769
+  + [Симуляторы] Waterpark Simulator (8.33 GB) - t=6889689
+  + [Симуляторы] Masters of Albion (8.02 GB) - t=6848926
+  + [Симуляторы] Megastore Simulator (7.34 GB) - t=6847813
+  + [Симуляторы] Tavern Keeper (8.42 GB) - t=6767900
+  + [Симуляторы] MX vs ATV Legends (56.15 GB) - t=6339135
+  + [Симуляторы] Spirit City: Lofi Sessions (5.69 GB) - t=6606131
+  + [Симуляторы] Trash Goblin (5.5 GB) - t=6948416
+  + [Аркады] Tantramantra (2.66 GB) - t=6948192
 
 --- Обновлённые раздачи ---
-  ~ [Симуляторы] Sardoinky (73.8 MB) - t=6942621
-  ~ [Новинки] Booster Pack Heroes (149.6 MB) - t=6936845
-  ~ [Экшены от первого лица] Blade and Sorcery (23.73 GB) - t=6519033
-  ~ [Экшены от первого лица] Far Far West (6.23 GB) - t=6851702
+  ~ [Новинки] Mirklurk: Every Step Matters (461.5 MB) - t=6942963
+  ~ [Новинки] Lightyear Frontier (4.31 GB) - t=6933028
+  ~ [Ролевые игры] GrimKeep (586.5 MB) - t=6945403
+  ~ [Новинки] Lost Bitcoin (711 MB) - t=6947171
+  ~ [Экшены от третьего лица] Duskfade (14.69 GB) - t=6894711
+  ~ [Ролевые игры] Aether and Iron (6.7 GB) - t=6838848
+  ~ [Стратегии в реальном времени] Whiskerwood (4.08 GB) - t=6768804
