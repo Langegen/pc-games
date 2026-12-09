@@ -1,31 +1,44 @@
-=== Изменения базы pc-games: 2026-12-08 02:06:33 ===
-Всего игр в базе: 5349
-Добавлено новых: 15
-Обновлено раздач: 7
-Дообогащено метаданными: 99
+=== Изменения базы pc-games: 2026-12-09 02:01:13 ===
+Всего игр в базе: 5367
+Добавлено новых: 18
+Обновлено раздач: 17
+Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Unharvest (387.7 MB) - t=6948726
-  + [Новинки] Jibbers (4.89 GB) - t=6948696
-  + [Новинки] Oomi’s Nook (2.59 GB) - t=6948652
-  + [Новинки] The Regreening (2.19 GB) - t=6948602
-  + [Новинки] A Game About Digging A Hole™ Together (957.4 MB) - t=6948597
-  + [Экшены от третьего лица] Trollheim: Gnomes (9.58 GB) - t=6948783
-  + [Симуляторы] Last Breath (17.23 GB) - t=6948769
-  + [Симуляторы] Waterpark Simulator (8.33 GB) - t=6889689
-  + [Симуляторы] Masters of Albion (8.02 GB) - t=6848926
-  + [Симуляторы] Megastore Simulator (7.34 GB) - t=6847813
-  + [Симуляторы] Tavern Keeper (8.42 GB) - t=6767900
-  + [Симуляторы] MX vs ATV Legends (56.15 GB) - t=6339135
-  + [Симуляторы] Spirit City: Lofi Sessions (5.69 GB) - t=6606131
-  + [Симуляторы] Trash Goblin (5.5 GB) - t=6948416
-  + [Аркады] Tantramantra (2.66 GB) - t=6948192
+  + [Новинки] Guns of Eschaton / 末世神枪 (42.44 GB) - t=6949135
+  + [Ролевые игры] Touhou Farming ~ Minoriko's Homestead Harvest (162.2 MB) - t=6742711
+  + [Ролевые игры] Warhammer 40,000: Rogue Trader (44.79 GB) - t=6293603
+  + [Пошаговые стратегии] Crimson Banner: War of Liberation / Алое Знамя: Война за Освобождение (7.34 GB) - t=6949123
+  + [Приключения и квесты] Mik (5.76 GB) - t=6949049
+  + [Приключения и квесты] Chop Chop Inc. (3.56 GB) - t=6892190
+  + [Приключения и квесты] Demonheart: Hunters (421.1 MB) - t=5844243
+  + [Симуляторы] Japanese Ramen Simulator (5.02 GB) - t=6920565
+  + [Симуляторы] Thomas and Friends: Wonders of Sodor (7.88 GB) - t=6905588
+  + [Симуляторы] Put Out The Sun (1.5 GB) - t=6948992
+  + [Симуляторы] Eastern Era / 宗门起源 (25.78 GB) - t=6837080
+  + [Симуляторы] Small Spaces (6.55 GB) - t=6908217
+  + [Симуляторы] Planetary Life (297.6 MB) - t=6948797
+  + [Аркады] tradesman: Deal to Dealer (94.4 MB) - t=6949032
+  + [Аркады] Aeterna Lucis (4.01 GB) - t=6949030
+  + [Аркады] Unlucky Mummy (223.3 MB) - t=6949018
+  + [Аркады] Pukey Goddess Shot Trick (1.1 GB) - t=6949013
+  + [Аркады] Million Depth (461.3 MB) - t=6772592
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Mirklurk: Every Step Matters (461.5 MB) - t=6942963
-  ~ [Новинки] Lightyear Frontier (4.31 GB) - t=6933028
-  ~ [Ролевые игры] GrimKeep (586.5 MB) - t=6945403
-  ~ [Новинки] Lost Bitcoin (711 MB) - t=6947171
-  ~ [Экшены от третьего лица] Duskfade (14.69 GB) - t=6894711
-  ~ [Ролевые игры] Aether and Iron (6.7 GB) - t=6838848
-  ~ [Стратегии в реальном времени] Whiskerwood (4.08 GB) - t=6768804
+  ~ [Симуляторы] A Sector Darkly (1.06 GB) - t=6945497
+  ~ [Симуляторы] PC Store Together (2.07 GB) - t=6942705
+  ~ [Симуляторы] Clear the Snow (13.9 GB) - t=6945923
+  ~ [Стратегии в реальном времени] Deep Corp (1.26 GB) - t=6870944
+  ~ [Стратегии в реальном времени] Tabletop Tavern (926.2 MB) - t=6869767
+  ~ [Приключения и квесты] Bye Sweet Carole (15.15 GB) - t=6755852
+  ~ [Приключения и квесты] Truckful (1.73 GB) - t=6921112
+  ~ [Приключения и квесты] Dreadmoor (6.35 GB) - t=6935488
+  ~ [Симуляторы] Wild West Pioneers (11.36 GB) - t=6917356
+  ~ [Симуляторы] Car Dealer Simulator (20.21 GB) - t=6780004
+  ~ [Симуляторы] HOOD (558.1 MB) - t=6944749
+  ~ [Симуляторы] Dressmaker (243.1 MB) - t=6912295
+  ~ [Симуляторы] Groundwork Simulator (4.38 GB) - t=6939507
+  ~ [Симуляторы] Bus Simulator 27 (17.57 GB) - t=6900770
+  ~ [Симуляторы] PC Cafe Simulator (9.29 GB) - t=6935715
+  ~ [Симуляторы] Sunkenland (21.89 GB) - t=6896471
+  ~ [Логические игры] A Place for Every Potion (361.4 MB) - t=6931503
