@@ -1,44 +1,42 @@
-=== Изменения базы pc-games: 2026-12-09 02:01:13 ===
-Всего игр в базе: 5367
-Добавлено новых: 18
-Обновлено раздач: 17
+=== Изменения базы pc-games: 2026-12-10 02:01:14 ===
+Всего игр в базе: 5380
+Добавлено новых: 13
+Обновлено раздач: 20
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Guns of Eschaton / 末世神枪 (42.44 GB) - t=6949135
-  + [Ролевые игры] Touhou Farming ~ Minoriko's Homestead Harvest (162.2 MB) - t=6742711
-  + [Ролевые игры] Warhammer 40,000: Rogue Trader (44.79 GB) - t=6293603
-  + [Пошаговые стратегии] Crimson Banner: War of Liberation / Алое Знамя: Война за Освобождение (7.34 GB) - t=6949123
-  + [Приключения и квесты] Mik (5.76 GB) - t=6949049
-  + [Приключения и квесты] Chop Chop Inc. (3.56 GB) - t=6892190
-  + [Приключения и квесты] Demonheart: Hunters (421.1 MB) - t=5844243
-  + [Симуляторы] Japanese Ramen Simulator (5.02 GB) - t=6920565
-  + [Симуляторы] Thomas and Friends: Wonders of Sodor (7.88 GB) - t=6905588
-  + [Симуляторы] Put Out The Sun (1.5 GB) - t=6948992
-  + [Симуляторы] Eastern Era / 宗门起源 (25.78 GB) - t=6837080
-  + [Симуляторы] Small Spaces (6.55 GB) - t=6908217
-  + [Симуляторы] Planetary Life (297.6 MB) - t=6948797
-  + [Аркады] tradesman: Deal to Dealer (94.4 MB) - t=6949032
-  + [Аркады] Aeterna Lucis (4.01 GB) - t=6949030
-  + [Аркады] Unlucky Mummy (223.3 MB) - t=6949018
-  + [Аркады] Pukey Goddess Shot Trick (1.1 GB) - t=6949013
-  + [Аркады] Million Depth (461.3 MB) - t=6772592
+  + [Новинки] Final Fantasy Resonance / ファイナルファンタジー レゾナンス (14.5 GB) - t=6949511
+  + [Новинки] Muri: Wildwoods (1.22 GB) - t=6949380
+  + [Новинки] Attack of the Astrals (270.5 MB) - t=6949369
+  + [Ролевые игры] Wartales (35.02 GB) - t=6144542
+  + [Приключения и квесты] Professor Layton and the New World of Steam (17.92 GB) - t=6949536
+  + [Приключения и квесты] Apple Crumble (740.4 MB) - t=6949266
+  + [Симуляторы] Thrifty Business (175.7 MB) - t=6862930
+  + [Симуляторы] Space Engineers 2 - Pioneer Edition (36.91 GB) - t=6636784
+  + [Симуляторы] Farming Simulator 25 (55.62 GB) - t=6598162
+  + [Симуляторы] Football Story (2.46 GB) - t=6949268
+  + [Симуляторы] The Planet Crafter (5.7 GB) - t=6803550
+  + [Аркады] Blood of Rome (733.5 MB) - t=6949504
+  + [Аркады] Le Mans Ultimate (51.4 GB) - t=6664722
 
 --- Обновлённые раздачи ---
-  ~ [Симуляторы] A Sector Darkly (1.06 GB) - t=6945497
-  ~ [Симуляторы] PC Store Together (2.07 GB) - t=6942705
-  ~ [Симуляторы] Clear the Snow (13.9 GB) - t=6945923
-  ~ [Стратегии в реальном времени] Deep Corp (1.26 GB) - t=6870944
-  ~ [Стратегии в реальном времени] Tabletop Tavern (926.2 MB) - t=6869767
-  ~ [Приключения и квесты] Bye Sweet Carole (15.15 GB) - t=6755852
-  ~ [Приключения и квесты] Truckful (1.73 GB) - t=6921112
-  ~ [Приключения и квесты] Dreadmoor (6.35 GB) - t=6935488
-  ~ [Симуляторы] Wild West Pioneers (11.36 GB) - t=6917356
-  ~ [Симуляторы] Car Dealer Simulator (20.21 GB) - t=6780004
-  ~ [Симуляторы] HOOD (558.1 MB) - t=6944749
-  ~ [Симуляторы] Dressmaker (243.1 MB) - t=6912295
-  ~ [Симуляторы] Groundwork Simulator (4.38 GB) - t=6939507
-  ~ [Симуляторы] Bus Simulator 27 (17.57 GB) - t=6900770
-  ~ [Симуляторы] PC Cafe Simulator (9.29 GB) - t=6935715
-  ~ [Симуляторы] Sunkenland (21.89 GB) - t=6896471
-  ~ [Логические игры] A Place for Every Potion (361.4 MB) - t=6931503
+  ~ [Новинки] Sulfur (1.06 GB) - t=6595270
+  ~ [Новинки] Vampy's Big Day (38.7 MB) - t=6935115
+  ~ [Экшены от третьего лица] Trollheim: Gnomes (9.61 GB) - t=6948783
+  ~ [Экшены от третьего лица] Into the Dead: Our Darkest Days (6.72 GB) - t=6675641
+  ~ [Экшены от третьего лица] Aliens: Fireteam Elite 2 (29.44 GB) - t=6899825
+  ~ [Экшены от первого лица] Forever Skies (23.37 GB) - t=6378449
+  ~ [Ролевые игры] Echoes of Mystralia (6.51 GB) - t=6893952
+  ~ [Ролевые игры] AetherCycle (40.91 GB) - t=6947117
+  ~ [Стратегии в реальном времени] Strategos (15.54 GB) - t=6806646
+  ~ [Стратегии в реальном времени] Crusader Kings III (3) (7.96 GB) - t=6589065
+  ~ [Стратегии в реальном времени] Company of Heroes 3 (36.01 GB) - t=6779206
+  ~ [Пошаговые стратегии] Zephon (8.9 GB) - t=6597292
+  ~ [Приключения и квесты] Atmosfar (12.06 GB) - t=6930021
+  ~ [Приключения и квесты] C.L.T. (648.9 MB) - t=6942708
+  ~ [Симуляторы] Put Out The Sun (1.53 GB) - t=6948992
+  ~ [Симуляторы] Trafficity (1017.2 MB) - t=6945758
+  ~ [Симуляторы] Inzoi (39.26 GB) - t=6668672
+  ~ [Симуляторы] Graveyard Keeper 2 (1.37 GB) - t=6912460
+  ~ [Симуляторы] Dirt Town (326.9 MB) - t=6947017
+  ~ [Симуляторы] Blind Descent (28.63 GB) - t=6946515
