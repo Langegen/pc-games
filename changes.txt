@@ -1,42 +1,41 @@
-=== Изменения базы pc-games: 2026-12-10 02:01:14 ===
-Всего игр в базе: 5380
-Добавлено новых: 13
-Обновлено раздач: 20
+=== Изменения базы pc-games: 2026-12-11 02:01:20 ===
+Всего игр в базе: 5398
+Добавлено новых: 18
+Обновлено раздач: 14
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Final Fantasy Resonance / ファイナルファンタジー レゾナンス (14.5 GB) - t=6949511
-  + [Новинки] Muri: Wildwoods (1.22 GB) - t=6949380
-  + [Новинки] Attack of the Astrals (270.5 MB) - t=6949369
-  + [Ролевые игры] Wartales (35.02 GB) - t=6144542
-  + [Приключения и квесты] Professor Layton and the New World of Steam (17.92 GB) - t=6949536
-  + [Приключения и квесты] Apple Crumble (740.4 MB) - t=6949266
-  + [Симуляторы] Thrifty Business (175.7 MB) - t=6862930
-  + [Симуляторы] Space Engineers 2 - Pioneer Edition (36.91 GB) - t=6636784
-  + [Симуляторы] Farming Simulator 25 (55.62 GB) - t=6598162
-  + [Симуляторы] Football Story (2.46 GB) - t=6949268
-  + [Симуляторы] The Planet Crafter (5.7 GB) - t=6803550
-  + [Аркады] Blood of Rome (733.5 MB) - t=6949504
-  + [Аркады] Le Mans Ultimate (51.4 GB) - t=6664722
+  + [Новинки] Abyssal Lapidary (8.19 GB) - t=6949746
+  + [Ролевые игры] Radius TactiX (195.6 MB) - t=6949679
+  + [Стратегии в реальном времени] Citystate Metropolis (4.15 GB) - t=6950060
+  + [Стратегии в реальном времени] Mar: Millions Are Rising (508 MB) - t=6949994
+  + [Симуляторы] My Winter Car (1.14 GB) - t=6794769
+  + [Симуляторы] STAGE TOUR (14.84 GB) - t=6950045
+  + [Симуляторы] Meltdown Crew (946.7 MB) - t=6950018
+  + [Симуляторы] Outworld Station (3.88 GB) - t=6682469
+  + [Симуляторы] Winter Resort Simulator 3 (10.05 GB) - t=6949973
+  + [Симуляторы] FPV Military Kamikaze Drone Simulator (4.45 GB) - t=6949967
+  + [Симуляторы] HavenCraft (2.21 GB) - t=6949905
+  + [Симуляторы] Fantasy Blacksmith Simulator (3.17 GB) - t=6949879
+  + [Симуляторы] Big Ambitions (2.21 GB) - t=6334920
+  + [Аркады] Disfigure (347.1 MB) - t=6925090
+  + [Аркады] Waltz and Jam (3.01 GB) - t=6949962
+  + [Аркады] Necesse (513.3 MB) - t=6759850
+  + [Аркады] Winter Burrow (520.4 MB) - t=6772130
+  + [Аркады] Whisper of the House (581.3 MB) - t=6738036
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Sulfur (1.06 GB) - t=6595270
-  ~ [Новинки] Vampy's Big Day (38.7 MB) - t=6935115
-  ~ [Экшены от третьего лица] Trollheim: Gnomes (9.61 GB) - t=6948783
-  ~ [Экшены от третьего лица] Into the Dead: Our Darkest Days (6.72 GB) - t=6675641
-  ~ [Экшены от третьего лица] Aliens: Fireteam Elite 2 (29.44 GB) - t=6899825
-  ~ [Экшены от первого лица] Forever Skies (23.37 GB) - t=6378449
-  ~ [Ролевые игры] Echoes of Mystralia (6.51 GB) - t=6893952
-  ~ [Ролевые игры] AetherCycle (40.91 GB) - t=6947117
-  ~ [Стратегии в реальном времени] Strategos (15.54 GB) - t=6806646
-  ~ [Стратегии в реальном времени] Crusader Kings III (3) (7.96 GB) - t=6589065
-  ~ [Стратегии в реальном времени] Company of Heroes 3 (36.01 GB) - t=6779206
-  ~ [Пошаговые стратегии] Zephon (8.9 GB) - t=6597292
-  ~ [Приключения и квесты] Atmosfar (12.06 GB) - t=6930021
-  ~ [Приключения и квесты] C.L.T. (648.9 MB) - t=6942708
-  ~ [Симуляторы] Put Out The Sun (1.53 GB) - t=6948992
-  ~ [Симуляторы] Trafficity (1017.2 MB) - t=6945758
-  ~ [Симуляторы] Inzoi (39.26 GB) - t=6668672
-  ~ [Симуляторы] Graveyard Keeper 2 (1.37 GB) - t=6912460
-  ~ [Симуляторы] Dirt Town (326.9 MB) - t=6947017
-  ~ [Симуляторы] Blind Descent (28.63 GB) - t=6946515
+  ~ [Симуляторы] Bamboo Ronin: The Last Cut (599.4 MB) - t=6941873
+  ~ [Экшены от первого лица] [Сборник] Serious Sam Fusion 2017 (Serious Sam HD: The First Encounter (Крутой Сэм HD: Первая кровь) / The Second Encounter (Второе пришествие) / Serious Sam 3: BFE) (10.93 GB) - t=6127530
+  ~ [Новинки] Sailwind (4.66 GB) - t=6948236
+  ~ [Аркады] Pukey Goddess Shot Trick (1.47 GB) - t=6949013
+  ~ [Ролевые игры] Enshrouded (49.05 GB) - t=6515577
+  ~ [Ролевые игры] Dysplaced (3.34 GB) - t=6826385
+  ~ [Стратегии в реальном времени] Kingdom Rush 6: Genesis TD (1.42 GB) - t=6913997
+  ~ [Стратегии в реальном времени] Sudden Strike 5 (17.7 GB) - t=6849402
+  ~ [Стратегии в реальном времени] The Guild 1 Remake: Europa 1410 (14.16 GB) - t=6910963
+  ~ [Стратегии в реальном времени] Star Trek Outposts Unknown (5.99 GB) - t=6925602
+  ~ [Стратегии в реальном времени] Zombies Aren't Real (258.4 MB) - t=6938047
+  ~ [Приключения и квесты] Arctic Drive (7.64 GB) - t=6943267
+  ~ [Симуляторы] Car Flipper (12.4 GB) - t=6945488
+  ~ [Симуляторы] The Long Dark (13.92 GB) - t=6608367
