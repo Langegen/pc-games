@@ -1,41 +1,21 @@
-=== Изменения базы pc-games: 2026-12-11 02:01:20 ===
-Всего игр в базе: 5398
-Добавлено новых: 18
-Обновлено раздач: 14
-Дообогащено метаданными: 100
+=== Изменения базы pc-games: 2026-12-12 02:51:47 ===
+Всего игр в базе: 5404
+Добавлено новых: 6
+Обновлено раздач: 6
+Дообогащено метаданными: 86
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Abyssal Lapidary (8.19 GB) - t=6949746
-  + [Ролевые игры] Radius TactiX (195.6 MB) - t=6949679
-  + [Стратегии в реальном времени] Citystate Metropolis (4.15 GB) - t=6950060
-  + [Стратегии в реальном времени] Mar: Millions Are Rising (508 MB) - t=6949994
-  + [Симуляторы] My Winter Car (1.14 GB) - t=6794769
-  + [Симуляторы] STAGE TOUR (14.84 GB) - t=6950045
-  + [Симуляторы] Meltdown Crew (946.7 MB) - t=6950018
-  + [Симуляторы] Outworld Station (3.88 GB) - t=6682469
-  + [Симуляторы] Winter Resort Simulator 3 (10.05 GB) - t=6949973
-  + [Симуляторы] FPV Military Kamikaze Drone Simulator (4.45 GB) - t=6949967
-  + [Симуляторы] HavenCraft (2.21 GB) - t=6949905
-  + [Симуляторы] Fantasy Blacksmith Simulator (3.17 GB) - t=6949879
-  + [Симуляторы] Big Ambitions (2.21 GB) - t=6334920
-  + [Аркады] Disfigure (347.1 MB) - t=6925090
-  + [Аркады] Waltz and Jam (3.01 GB) - t=6949962
-  + [Аркады] Necesse (513.3 MB) - t=6759850
-  + [Аркады] Winter Burrow (520.4 MB) - t=6772130
-  + [Аркады] Whisper of the House (581.3 MB) - t=6738036
+  + [Экшены от первого лица] Star Wars Battlefront (52.17 GB) - t=6950608
+  + [Экшены от первого лица] BioShock 2: Legacy Edition (21.31 GB) - t=6950128
+  + [Экшены от первого лица] BioShock: Legacy Edition (21.58 GB) - t=6950126
+  + [Аркады] GuGu Pizza: Delivering Pizza to the Space Station? Boss, this is just not right! (1.01 GB) - t=6950290
+  + [Аркады] 10 Million Pixels (637.9 MB) - t=6950285
+  + [Логические игры] Stuck On Me (878.7 MB) - t=6950311
 
 --- Обновлённые раздачи ---
-  ~ [Симуляторы] Bamboo Ronin: The Last Cut (599.4 MB) - t=6941873
+  ~ [Новинки] Aksun (3.6 GB) - t=6944074
   ~ [Экшены от первого лица] [Сборник] Serious Sam Fusion 2017 (Serious Sam HD: The First Encounter (Крутой Сэм HD: Первая кровь) / The Second Encounter (Второе пришествие) / Serious Sam 3: BFE) (10.93 GB) - t=6127530
-  ~ [Новинки] Sailwind (4.66 GB) - t=6948236
-  ~ [Аркады] Pukey Goddess Shot Trick (1.47 GB) - t=6949013
-  ~ [Ролевые игры] Enshrouded (49.05 GB) - t=6515577
-  ~ [Ролевые игры] Dysplaced (3.34 GB) - t=6826385
-  ~ [Стратегии в реальном времени] Kingdom Rush 6: Genesis TD (1.42 GB) - t=6913997
-  ~ [Стратегии в реальном времени] Sudden Strike 5 (17.7 GB) - t=6849402
-  ~ [Стратегии в реальном времени] The Guild 1 Remake: Europa 1410 (14.16 GB) - t=6910963
-  ~ [Стратегии в реальном времени] Star Trek Outposts Unknown (5.99 GB) - t=6925602
-  ~ [Стратегии в реальном времени] Zombies Aren't Real (258.4 MB) - t=6938047
-  ~ [Приключения и квесты] Arctic Drive (7.64 GB) - t=6943267
-  ~ [Симуляторы] Car Flipper (12.4 GB) - t=6945488
-  ~ [Симуляторы] The Long Dark (13.92 GB) - t=6608367
+  ~ [Новинки] Guns of Eschaton / 末世神枪 (42.32 GB) - t=6949135
+  ~ [Приключения и квесты] Arctic Drive (7.69 GB) - t=6943267
+  ~ [Симуляторы] Minecraft: Bedrock Edition (2.17 GB) - t=6444229
+  ~ [Симуляторы] Probably Stolen - Cyberpunk Shopkeeper Sim (1.02 GB) - t=6929299

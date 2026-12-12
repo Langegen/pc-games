@@ -21,7 +21,7 @@
     "slug": "arcade",
     "parent": null,
     "is_retro": false,
-    "games_count": 570
+    "games_count": 572
   },
   {
     "id": "959",
@@ -37,7 +37,7 @@
     "slug": "puzzle",
     "parent": null,
     "is_retro": false,
-    "games_count": 420
+    "games_count": 421
   },
   {
     "id": "635",
@@ -125,7 +125,7 @@
     "slug": "action-fps",
     "parent": "Экшены",
     "is_retro": false,
-    "games_count": 410
+    "games_count": 413
   },
   {
     "id": "646",
