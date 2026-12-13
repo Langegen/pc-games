@@ -1,21 +1,33 @@
-=== Изменения базы pc-games: 2026-12-12 02:51:47 ===
-Всего игр в базе: 5404
-Добавлено новых: 6
-Обновлено раздач: 6
-Дообогащено метаданными: 86
+=== Изменения базы pc-games: 2026-12-13 02:21:14 ===
+Всего игр в базе: 5424
+Добавлено новых: 20
+Обновлено раздач: 4
+Дообогащено метаданными: 95
 
 --- Новые раздачи [portable] ---
-  + [Экшены от первого лица] Star Wars Battlefront (52.17 GB) - t=6950608
-  + [Экшены от первого лица] BioShock 2: Legacy Edition (21.31 GB) - t=6950128
-  + [Экшены от первого лица] BioShock: Legacy Edition (21.58 GB) - t=6950126
-  + [Аркады] GuGu Pizza: Delivering Pizza to the Space Station? Boss, this is just not right! (1.01 GB) - t=6950290
-  + [Аркады] 10 Million Pixels (637.9 MB) - t=6950285
-  + [Логические игры] Stuck On Me (878.7 MB) - t=6950311
+  + [Новинки] Tiny Fortress (366.7 MB) - t=6951025
+  + [Новинки] MMOS: MMO Simulator (586 MB) - t=6951167
+  + [Новинки] DataCenter Tycoon (422.9 MB) - t=6950977
+  + [Новинки] International Football Manager 27 (3.09 GB) - t=6950830
+  + [Новинки] Basileia (410.6 MB) - t=6950823
+  + [Новинки] Dear Passengers: Airline Chaos (1.68 GB) - t=6950820
+  + [Новинки] Gearsmith (351.4 MB) - t=6950813
+  + [Новинки] Kommunalka (1.79 GB) - t=6950810
+  + [Новинки] Open Up! It's Me / Открывай, это я! (6.53 GB) - t=6950838
+  + [Новинки] Drink the Ocean (181.3 MB) - t=6950644
+  + [Новинки] Carpet Daddy (1.73 GB) - t=6950643
+  + [Новинки] Oloid / Олоид - мистическая визуальная новелла (701.7 MB) - t=6950638
+  + [Новинки] Oh Shear! (219 MB) - t=6950636
+  + [Новинки] Almarti: Trade in the Woods (96 MB) - t=6950633
+  + [Новинки] Pawshot (320.5 MB) - t=6950630
+  + [Ролевые игры] Persona 4 Golden (10.51 GB) - t=6834874
+  + [Стратегии в реальном времени] Incremental RTS (371.8 MB) - t=6942709
+  + [Стратегии в реальном времени] Send More Men (393 MB) - t=6950645
+  + [Аркады] Bad Bitch Blasters (587.7 MB) - t=6951011
+  + [Квесты в стиле Поиск предметов] A Wasteland Full of Cats (1.04 GB) - t=6950951
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Aksun (3.6 GB) - t=6944074
-  ~ [Экшены от первого лица] [Сборник] Serious Sam Fusion 2017 (Serious Sam HD: The First Encounter (Крутой Сэм HD: Первая кровь) / The Second Encounter (Второе пришествие) / Serious Sam 3: BFE) (10.93 GB) - t=6127530
-  ~ [Новинки] Guns of Eschaton / 末世神枪 (42.32 GB) - t=6949135
-  ~ [Приключения и квесты] Arctic Drive (7.69 GB) - t=6943267
-  ~ [Симуляторы] Minecraft: Bedrock Edition (2.17 GB) - t=6444229
-  ~ [Симуляторы] Probably Stolen - Cyberpunk Shopkeeper Sim (1.02 GB) - t=6929299
+  ~ [Ролевые игры] Warhammer 40,000: Rogue Trader (44.67 GB) - t=6293603
+  ~ [Ролевые игры] Wartales (34.79 GB) - t=6144542
+  ~ [Стратегии в реальном времени] Citystate Metropolis (4.14 GB) - t=6950060
+  ~ [Автосимуляторы и гонки] CarX Drift Racing Online (1.17 GB) - t=5484322
