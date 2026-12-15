@@ -1,55 +1,25 @@
-=== Изменения базы pc-games: 2026-12-14 02:01:20 ===
-Всего игр в базе: 5439
-Добавлено новых: 15
-Обновлено раздач: 34
+=== Изменения базы pc-games: 2026-12-15 02:01:28 ===
+Всего игр в базе: 5443
+Добавлено новых: 4
+Обновлено раздач: 12
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Horse Racing Manager (858.4 MB) - t=6896896
-  + [Ролевые игры] Spark in the Dark (8.65 GB) - t=6842482
-  + [Пошаговые стратегии] Ancient Enemy (120 MB) - t=5880217
-  + [Приключения и квесты] The Séance (Seance) of Blake Manor (892.6 MB) - t=6765481
-  + [Приключения и квесты] Invokyr (4.69 GB) - t=6920047
-  + [Симуляторы] mazebound: Hunt, Gather, Run! (3.64 GB) - t=6951904
-  + [Симуляторы] Wreckfest 2 (18.98 GB) - t=6664869
-  + [Симуляторы] Surviving Mars: Relaunched (10.54 GB) - t=6770998
-  + [Симуляторы] Solarpunk (819 MB) - t=6868332
-  + [Симуляторы] Everrail (10.7 GB) - t=6884757
-  + [Симуляторы] Esports Manager 2026 (8.02 GB) - t=6882682
-  + [Симуляторы] Bus Bound (46.86 GB) - t=6852548
-  + [Симуляторы] Anymaker (335.5 MB) - t=6911020
-  + [Аркады] boost vector ex (628.9 MB) - t=6951824
-  + [Аркады] Zero Sievert (1.18 GB) - t=6907110
+  + [Новинки] Hotel 13 (1.81 GB) - t=6952323
+  + [Пошаговые стратегии] Hold The Mine (1.54 GB) - t=6952250
+  + [Симуляторы] DeCube (246.2 MB) - t=6952231
+  + [Аркады] Magicraft / Магическое Ремесло (2.41 GB) - t=6441183
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Drink the Ocean (207.7 MB) - t=6950644
-  ~ [Новинки] Gearsmith (355.7 MB) - t=6950813
-  ~ [Приключения и квесты] Hela: of Mice and Magic (11.41 GB) - t=6945933
-  ~ [Экшены от третьего лица] Into the Dead: Our Darkest Days (6.72 GB) - t=6675641
-  ~ [Экшены от третьего лица] Icarus (49.97 GB) - t=6590097
-  ~ [Экшены от третьего лица] Dragonkin: The Banished (39.58 GB) - t=6831107
-  ~ [Экшены от третьего лица] 007 First Light (53.91 GB) - t=6868805
-  ~ [Экшены от первого лица] Valor Mortis (44.38 GB) - t=6922357
-  ~ [Экшены от первого лица] Silica (44.8 GB) - t=6359799
-  ~ [Ролевые игры] Zero Parades: Director's Cut (12.89 GB) - t=6860978
-  ~ [Ролевые игры] Lords of the Fallen (33.1 GB) - t=6421573
-  ~ [Ролевые игры] Frosthaven (36.31 GB) - t=6923119
-  ~ [Ролевые игры] Dune: Awakening (45.46 GB) - t=6910216
-  ~ [Ролевые игры] AetherCycle (40.89 GB) - t=6947117
-  ~ [Стратегии в реальном времени] Strategos (15.65 GB) - t=6806646
-  ~ [Стратегии в реальном времени] Star Trek: Voyager - Across the Unknown (10.49 GB) - t=6818993
-  ~ [Стратегии в реальном времени] Europa Universalis V (5) (7.44 GB) - t=6767829
-  ~ [Новинки] Ashes of the Singularity II (2) (16.71 GB) - t=6935957
-  ~ [Пошаговые стратегии] Warhammer 40,000: Gladius - Relics of War (4.99 GB) - t=6804822
-  ~ [Пошаговые стратегии] Menace (12.33 GB) - t=6812699
-  ~ [Приключения и квесты] Outbound (14.66 GB) - t=6857374
-  ~ [Приключения и квесты] Nivalis Nights (29.06 GB) - t=6915847
-  ~ [Симуляторы] PC Store Together (2.08 GB) - t=6942705
-  ~ [Симуляторы] Ale and Tale Tavern (2.21 GB) - t=6570356
-  ~ [Симуляторы] Subnautica 2 (16.89 GB) - t=6857785
-  ~ [Симуляторы] StarSand Island (9.71 GB) - t=6815746
-  ~ [Симуляторы] Sol One (3 GB) - t=6939446
-  ~ [Симуляторы] Paralives (6.13 GB) - t=6862818
-  ~ [Симуляторы] Car Flipper (12.4 GB) - t=6945488
-  ~ [Симуляторы] Dirt Town (331.8 MB) - t=6947017
-  ... и ещё 4 раздач
+  ~ [Ролевые игры] GrimKeep (595.7 MB) - t=6945403
+  ~ [Аркады] Blood of Rome (807.8 MB) - t=6949504
+  ~ [Новинки] Quadrillion Carrots (2.83 GB) - t=6947165
+  ~ [Экшены от первого лица] BioShock 2: Legacy Edition (23.16 GB) - t=6950128
+  ~ [Экшены от первого лица] BioShock: Legacy Edition (23.21 GB) - t=6950126
+  ~ [Ролевые игры] Project Zomboid (9.57 GB) - t=6695898
+  ~ [Ролевые игры] Ledgerbound (4.78 GB) - t=6896521
+  ~ [Ролевые игры] Dawnsbury Days (1.43 GB) - t=6794623
+  ~ [Ролевые игры] Heroes' Vow: Three Kingdoms (4.97 GB) - t=6913212
+  ~ [Симуляторы] Car Dealer Simulator (20.22 GB) - t=6780004
+  ~ [Логические игры] shapez 2 (1.94 GB) - t=6562695
+  ~ [Логические игры] Alchemy Factory (3.23 GB) - t=6786244
