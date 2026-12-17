@@ -1,25 +1,71 @@
-=== Изменения базы pc-games: 2026-12-15 02:01:28 ===
-Всего игр в базе: 5443
-Добавлено новых: 4
-Обновлено раздач: 12
+=== Изменения базы pc-games: 2026-12-17 02:01:20 ===
+Всего игр в базе: 5474
+Добавлено новых: 31
+Обновлено раздач: 39
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Hotel 13 (1.81 GB) - t=6952323
-  + [Пошаговые стратегии] Hold The Mine (1.54 GB) - t=6952250
-  + [Симуляторы] DeCube (246.2 MB) - t=6952231
-  + [Аркады] Magicraft / Магическое Ремесло (2.41 GB) - t=6441183
+  + [Новинки] Perfectly Folded (2.91 GB) - t=6952946
+  + [Новинки] Sandcastle (1.6 GB) - t=6952815
+  + [Новинки] Dropnauts (485.3 MB) - t=6952814
+  + [Новинки] Slimetopia (1.48 GB) - t=6952816
+  + [Новинки] One More Floor (160.2 MB) - t=6952558
+  + [Новинки] Minato (194.1 MB) - t=6952559
+  + [Новинки] At Once, My Lord! (927 MB) - t=6952560
+  + [Новинки] Crackheads (5.28 GB) - t=6952565
+  + [Новинки] Archwizard (670.1 MB) - t=6952568
+  + [Новинки] Just Dying (504.3 MB) - t=6952571
+  + [Новинки] Diskette Dungeon (2.06 GB) - t=6952574
+  + [Ролевые игры] Tainted Grail: The Fall of Avalon (39.75 GB) - t=6867152
+  + [Ролевые игры] Tainted Grail: The Fall of Avalon (40.68 GB) - t=6696915
+  + [Ролевые игры] Norse: Oath of Blood (41.23 GB) - t=6818402
+  + [Стратегии в реальном времени] Defilade (5.67 GB) - t=6952852
+  + [Приключения и квесты] Reanimal (17.43 GB) - t=6816483
+  + [Приключения и квесты] lily's world XD (999.3 MB) - t=6910341
+  + [Симуляторы] Foundry (5.61 GB) - t=6527193
+  + [Симуляторы] Osta (485.2 MB) - t=6889225
+  + [Симуляторы] American Truck Simulator (27.82 GB) - t=6776258
+  + [Симуляторы] Flight of Nova (14.73 GB) - t=6504101
+  + [Симуляторы] Beyond the Map (3.74 GB) - t=6835768
+  + [Симуляторы] Frostpunk 2 (29.96 GB) - t=6806106
+  + [Симуляторы] Hell Cleaners (1018.2 MB) - t=6952620
+  + [Симуляторы] Seedling (539.1 MB) - t=6952563
+  + [Симуляторы] Blackout Route (10.83 GB) - t=6952561
+  + [Симуляторы] Palworld (40.1 GB) - t=6880413
+  + [Симуляторы] Wild West Miner Simulator (4.83 GB) - t=6894665
+  + [Аркады] It's Fine (123.5 MB) - t=6953107
+  + [Аркады] Red Ball 4 (128.1 MB) - t=6953036
+  ... и ещё 1 раздач
 
 --- Обновлённые раздачи ---
-  ~ [Ролевые игры] GrimKeep (595.7 MB) - t=6945403
-  ~ [Аркады] Blood of Rome (807.8 MB) - t=6949504
-  ~ [Новинки] Quadrillion Carrots (2.83 GB) - t=6947165
-  ~ [Экшены от первого лица] BioShock 2: Legacy Edition (23.16 GB) - t=6950128
-  ~ [Экшены от первого лица] BioShock: Legacy Edition (23.21 GB) - t=6950126
-  ~ [Ролевые игры] Project Zomboid (9.57 GB) - t=6695898
-  ~ [Ролевые игры] Ledgerbound (4.78 GB) - t=6896521
-  ~ [Ролевые игры] Dawnsbury Days (1.43 GB) - t=6794623
-  ~ [Ролевые игры] Heroes' Vow: Three Kingdoms (4.97 GB) - t=6913212
-  ~ [Симуляторы] Car Dealer Simulator (20.22 GB) - t=6780004
-  ~ [Логические игры] shapez 2 (1.94 GB) - t=6562695
-  ~ [Логические игры] Alchemy Factory (3.23 GB) - t=6786244
+  ~ [Новинки] DataCenter Tycoon (425.8 MB) - t=6950977
+  ~ [Новинки] Gearsmith (334.2 MB) - t=6950813
+  ~ [Экшены от третьего лица] Vampires: Bloodlord Rising (16.07 GB) - t=6809809
+  ~ [Экшены от третьего лица] Halloween: The Game (31.83 GB) - t=6904199
+  ~ [Экшены от третьего лица] 007 First Light (53.91 GB) - t=6868805
+  ~ [Экшены от первого лица] Forever Skies (23.37 GB) - t=6378449
+  ~ [Ролевые игры] Wartales (34.79 GB) - t=6144542
+  ~ [Ролевые игры] The Blood of Dawnwalker (55.5 GB) - t=6903361
+  ~ [Ролевые игры] Spark in the Dark (8.79 GB) - t=6842482
+  ~ [Ролевые игры] Last Epoch (23.37 GB) - t=6832570
+  ~ [Ролевые игры] Dysplaced (3.5 GB) - t=6826385
+  ~ [Ролевые игры] Queen's Domain (833.5 MB) - t=6930816
+  ~ [Ролевые игры] Rungore (504.9 MB) - t=6564565
+  ~ [Ролевые игры] Warhammer 40,000: Rogue Trader (44.64 GB) - t=6293603
+  ~ [Ролевые игры] Persona 4 Golden (10.51 GB) - t=6834874
+  ~ [Стратегии в реальном времени] Strategos (15.65 GB) - t=6806646
+  ~ [Стратегии в реальном времени] Crusader Kings III (3) (7.96 GB) - t=6589065
+  ~ [Новинки] Ashes of the Singularity II (2) (16.7 GB) - t=6935957
+  ~ [Стратегии в реальном времени] Citystate Metropolis (4.14 GB) - t=6950060
+  ~ [Пошаговые стратегии] Galactic Civilizations IV (4) (32.07 GB) - t=6208328
+  ~ [Пошаговые стратегии] Troubleshooter: Abandoned Children (16.69 GB) - t=6147190
+  ~ [Пошаговые стратегии] Dupery: A Game of Solo Deduction (1.45 GB) - t=6923603
+  ~ [Приключения и квесты] Lay of the Land (2.32 GB) - t=6842399
+  ~ [Симуляторы] Wreckfest 2 (18.98 GB) - t=6664869
+  ~ [Симуляторы] Ride 6 (57.86 GB) - t=6815960
+  ~ [Симуляторы] Blind Descent (28.64 GB) - t=6946515
+  ~ [Симуляторы] BeamNG.drive (55.2 GB) - t=6888490
+  ~ [Симуляторы] Euro Truck Simulator 2 / С грузом по Европе 3 (39.56 GB) - t=6011864
+  ~ [Симуляторы] Out of Orbit (451.4 MB) - t=6900474
+  ~ [Новинки] Code Market (153 MB) - t=6938974
+  ... и ещё 9 раздач
