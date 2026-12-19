@@ -1,36 +1,44 @@
-=== Изменения базы pc-games: 2026-12-18 02:04:04 ===
-Всего игр в базе: 5486
-Добавлено новых: 12
-Обновлено раздач: 15
-Дообогащено метаданными: 100
+=== Изменения базы pc-games: 2026-12-19 02:48:43 ===
+Всего игр в базе: 5507
+Добавлено новых: 21
+Обновлено раздач: 14
+Дообогащено метаданными: 87
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Towers of Babble (155.5 MB) - t=6953487
-  + [Новинки] amen: The Quiet Exodus (952.8 MB) - t=6953096
-  + [Ролевые игры] Marvel's Midnight Suns (58.83 GB) - t=6842938
-  + [Приключения и квесты] over the hill (1.98 GB) - t=6923248
-  + [Симуляторы] Apple Picker (1.04 GB) - t=6953859
-  + [Симуляторы] Deforest a Planet (232.4 MB) - t=6953854
-  + [Симуляторы] Earth-ish (808.5 MB) - t=6953761
-  + [Симуляторы] FPV Labs - Drone Simulator (11.68 GB) - t=6903037
-  + [Симуляторы] Star Wars: Squadrons (30.95 GB) - t=6772818
-  + [Аркады] Death Must Die (2.58 GB) - t=6881740
-  + [Аркады] Antivirus Survivors 2003 Professional (318.2 MB) - t=6916563
-  + [Логические игры] Maybe... I'll go to the beach (310.7 MB) - t=6953858
+  + [Новинки] Witch's Apocalyptic Journey (1002.8 MB) - t=6954223
+  + [Новинки] Beatblock (714.1 MB) - t=6954209
+  + [Экшены от первого лица] Battlefield 4 (36.73 GB) - t=6954148
+  + [Стратегии в реальном времени] Exodus Core (4.01 GB) - t=6953864
+  + [Приключения и квесты] Shin Megami Tensei V (5): Vengeance (30.15 GB) - t=6823765
+  + [Приключения и квесты] Sanitarium Enhanced (2.57 GB) - t=6953882
+  + [Приключения и квесты] Boy Escape from School / Побег Пацана из Школы (485.6 MB) - t=6953860
+  + [Симуляторы] Construction Company (3.64 GB) - t=6901671
+  + [Симуляторы] Rent Due (9.49 GB) - t=6954132
+  + [Симуляторы] Software Inc. (297 MB) - t=6953937
+  + [Симуляторы] One More Pop (508.8 MB) - t=6953880
+  + [Симуляторы] Goblin Smasher (198.9 MB) - t=6953879
+  + [Симуляторы] Christmas Gingerbread Cookie Shop (293.3 MB) - t=6953876
+  + [Симуляторы] DashBreaker (331.3 MB) - t=6953868
+  + [Симуляторы] Organize my Shop 2: Pet Shop (687.2 MB) - t=6953867
+  + [Симуляторы] Sort The Dumplings (6.5 GB) - t=6953866
+  + [Аркады] 777 HERO ~The One Who Defies Time~ (420.4 MB) - t=6954217
+  + [Аркады] Monster Battles (553.3 MB) - t=6954211
+  + [Аркады] Hardpack Rally (412.6 MB) - t=6953872
+  + [Аркады] PBA Pro Bowling 2027 (18.51 GB) - t=6953870
+  + [Логические игры] Unending Aqua (5.46 GB) - t=6953863
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Zed Zone (503.2 MB) - t=6918199
-  ~ [Новинки] Horse Racing Manager (860.3 MB) - t=6896896
-  ~ [Экшены от первого лица] Twisted Tower (2.6 GB) - t=6897472
-  ~ [Стратегии в реальном времени] Bandit Simulator TD / 塔防山贼模拟器 (334.4 MB) - t=6936187
-  ~ [Пошаговые стратегии] The Legend of Fancy Realm Remake (13.85 GB) - t=6906429
-  ~ [Симуляторы] KOTAMON: My Sis Found A Super-Rare Card In Her Cereal Box, So I Became A Garbage Man To Find The Entire Collection And Earn $1,000,000 (1.18 GB) - t=6898412
+  ~ [Новинки] Abyssal Lapidary (5.09 GB) - t=6949746
+  ~ [Приключения и квесты] Going my way? (1.44 GB) - t=6945954
+  ~ [Аркады] Pukey Goddess Shot Trick (1.47 GB) - t=6949013
+  ~ [Ролевые игры] Dwarf Fortress (1.28 GB) - t=6292908
+  ~ [Новинки] Slotbound (161.3 MB) - t=6938003
+  ~ [Приключения и квесты] Moadra / Моадра (8.21 GB) - t=6926372
+  ~ [Приключения и квесты] Atmosfar (12.09 GB) - t=6930021
   ~ [Симуляторы] Nuclear Option (3.84 GB) - t=6457658
-  ~ [Симуляторы] Goat Simulator 3 (15.62 GB) - t=6707725
-  ~ [Симуляторы] STAGE TOUR (14.84 GB) - t=6950045
-  ~ [Симуляторы] No Asteroids (607.2 MB) - t=6942636
-  ~ [Симуляторы] Minecraft: Bedrock Edition (2.17 GB) - t=6444229
-  ~ [Аркады] Takeover 2 (5.36 GB) - t=6936073
-  ~ [Аркады] Hot Wheels Infinite Rush - Ultimate Edition (20.02 GB) - t=6907023
-  ~ [Аркады] Zero Sievert (1.19 GB) - t=6907110
-  ~ [Логические игры] Escape Simulator (43.49 GB) - t=6896950
+  ~ [Симуляторы] Moon Sweepers (834.5 MB) - t=6928476
+  ~ [Симуляторы] The Last Caretaker (18.69 GB) - t=6808904
+  ~ [Хорроры] No, I'm not a Human (2.33 GB) - t=6744939
+  ~ [Аркады] Rift of the NecroDancer (4.59 GB) - t=6888323
+  ~ [Логические игры] Sudoku Mansion (192.9 MB) - t=6928395
+  ~ [Логические игры] Rainbow Legends (1.24 GB) - t=6876672
