@@ -1,44 +1,31 @@
-=== Изменения базы pc-games: 2026-12-19 02:48:43 ===
-Всего игр в базе: 5507
-Добавлено новых: 21
-Обновлено раздач: 14
-Дообогащено метаданными: 87
+=== Изменения базы pc-games: 2026-12-20 02:25:09 ===
+Всего игр в базе: 5518
+Добавлено новых: 11
+Обновлено раздач: 11
+Дообогащено метаданными: 94
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Witch's Apocalyptic Journey (1002.8 MB) - t=6954223
-  + [Новинки] Beatblock (714.1 MB) - t=6954209
-  + [Экшены от первого лица] Battlefield 4 (36.73 GB) - t=6954148
-  + [Стратегии в реальном времени] Exodus Core (4.01 GB) - t=6953864
-  + [Приключения и квесты] Shin Megami Tensei V (5): Vengeance (30.15 GB) - t=6823765
-  + [Приключения и квесты] Sanitarium Enhanced (2.57 GB) - t=6953882
-  + [Приключения и квесты] Boy Escape from School / Побег Пацана из Школы (485.6 MB) - t=6953860
-  + [Симуляторы] Construction Company (3.64 GB) - t=6901671
-  + [Симуляторы] Rent Due (9.49 GB) - t=6954132
-  + [Симуляторы] Software Inc. (297 MB) - t=6953937
-  + [Симуляторы] One More Pop (508.8 MB) - t=6953880
-  + [Симуляторы] Goblin Smasher (198.9 MB) - t=6953879
-  + [Симуляторы] Christmas Gingerbread Cookie Shop (293.3 MB) - t=6953876
-  + [Симуляторы] DashBreaker (331.3 MB) - t=6953868
-  + [Симуляторы] Organize my Shop 2: Pet Shop (687.2 MB) - t=6953867
-  + [Симуляторы] Sort The Dumplings (6.5 GB) - t=6953866
-  + [Аркады] 777 HERO ~The One Who Defies Time~ (420.4 MB) - t=6954217
-  + [Аркады] Monster Battles (553.3 MB) - t=6954211
-  + [Аркады] Hardpack Rally (412.6 MB) - t=6953872
-  + [Аркады] PBA Pro Bowling 2027 (18.51 GB) - t=6953870
-  + [Логические игры] Unending Aqua (5.46 GB) - t=6953863
+  + [Новинки] Wish Upon A Llama (88.5 MB) - t=6954745
+  + [Новинки] Black Hole Simulator / Симулятор чёрной дыры (1.17 GB) - t=6954382
+  + [Новинки] In Full Bloom / В полном расцвете (955.4 MB) - t=6954384
+  + [Новинки] Boxing Tycoon (12.95 GB) - t=6954388
+  + [Стратегии в реальном времени] Bibidi Bibidi! (5.56 GB) - t=6955031
+  + [Симуляторы] Galaxy Unwritten (59.35 GB) - t=6955030
+  + [Симуляторы] Ant Mill Inc (1.16 GB) - t=6954825
+  + [Хорроры] Books & Blood (270.9 MB) - t=6955025
+  + [Аркады] Sir, We Have an Orc Problem (61.8 MB) - t=6888825
+  + [Аркады] Hatsune Miku: Project DIVA Mega Mix+ (32.79 GB) - t=6954700
+  + [Квесты в стиле Поиск предметов] 100 Olympic Cats (316.2 MB) - t=6955028
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Abyssal Lapidary (5.09 GB) - t=6949746
-  ~ [Приключения и квесты] Going my way? (1.44 GB) - t=6945954
-  ~ [Аркады] Pukey Goddess Shot Trick (1.47 GB) - t=6949013
-  ~ [Ролевые игры] Dwarf Fortress (1.28 GB) - t=6292908
-  ~ [Новинки] Slotbound (161.3 MB) - t=6938003
-  ~ [Приключения и квесты] Moadra / Моадра (8.21 GB) - t=6926372
-  ~ [Приключения и квесты] Atmosfar (12.09 GB) - t=6930021
-  ~ [Симуляторы] Nuclear Option (3.84 GB) - t=6457658
-  ~ [Симуляторы] Moon Sweepers (834.5 MB) - t=6928476
-  ~ [Симуляторы] The Last Caretaker (18.69 GB) - t=6808904
-  ~ [Хорроры] No, I'm not a Human (2.33 GB) - t=6744939
-  ~ [Аркады] Rift of the NecroDancer (4.59 GB) - t=6888323
-  ~ [Логические игры] Sudoku Mansion (192.9 MB) - t=6928395
-  ~ [Логические игры] Rainbow Legends (1.24 GB) - t=6876672
+  ~ [Новинки] MMOS: MMO Simulator (586.3 MB) - t=6951167
+  ~ [Экшены от первого лица] 7 Days to Die (13.81 GB) - t=5788191
+  ~ [Стратегии в реальном времени] County of Fortune (650.2 MB) - t=6933760
+  ~ [Симуляторы] Car Flipper (12.44 GB) - t=6945488
+  ~ [Новинки] It Thinks! - Build Your Own GPU (177.6 MB) - t=6940816
+  ~ [Симуляторы] ArmorSim (734.6 MB) - t=6910896
+  ~ [Симуляторы] Moon Sweepers (706.1 MB) - t=6928476
+  ~ [Симуляторы] Frostpunk 2 (29.9 GB) - t=6806106
+  ~ [Хорроры] Shift At Midnight (322.6 MB) - t=6888832
+  ~ [Аркады] iRacing Studios Nascar 26 Gold Edition (57.48 GB) - t=6909097
+  ~ [Автосимуляторы и гонки] CarX Drift Racing Online (1.17 GB) - t=5484322

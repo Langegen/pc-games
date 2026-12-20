@@ -21,7 +21,7 @@
     "slug": "arcade",
     "parent": null,
     "is_retro": false,
-    "games_count": 585
+    "games_count": 587
   },
   {
     "id": "959",
@@ -45,7 +45,7 @@
     "slug": "new",
     "parent": null,
     "is_retro": false,
-    "games_count": 203
+    "games_count": 207
   },
   {
     "id": "2115",
@@ -77,7 +77,7 @@
     "slug": "simulators",
     "parent": null,
     "is_retro": false,
-    "games_count": 708
+    "games_count": 710
   },
   {
     "id": "2187",
@@ -93,7 +93,7 @@
     "slug": "horror",
     "parent": null,
     "is_retro": false,
-    "games_count": 517
+    "games_count": 518
   },
   {
     "id": "1008",
@@ -101,7 +101,7 @@
     "slug": "hidden-object",
     "parent": "Приключения и квесты",
     "is_retro": false,
-    "games_count": 66
+    "games_count": 67
   },
   {
     "id": "2226",
@@ -117,7 +117,7 @@
     "slug": "strategy-rts",
     "parent": "Стратегии",
     "is_retro": false,
-    "games_count": 413
+    "games_count": 414
   },
   {
     "id": "647",
