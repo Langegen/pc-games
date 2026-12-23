@@ -21,7 +21,7 @@
     "slug": "arcade",
     "parent": null,
     "is_retro": false,
-    "games_count": 587
+    "games_count": 589
   },
   {
     "id": "959",
@@ -45,7 +45,7 @@
     "slug": "new",
     "parent": null,
     "is_retro": false,
-    "games_count": 220
+    "games_count": 222
   },
   {
     "id": "2115",
@@ -61,7 +61,7 @@
     "slug": "adventure",
     "parent": null,
     "is_retro": false,
-    "games_count": 587
+    "games_count": 588
   },
   {
     "id": "52",
@@ -77,7 +77,7 @@
     "slug": "simulators",
     "parent": null,
     "is_retro": false,
-    "games_count": 711
+    "games_count": 717
   },
   {
     "id": "2187",
@@ -117,7 +117,7 @@
     "slug": "strategy-rts",
     "parent": "Стратегии",
     "is_retro": false,
-    "games_count": 414
+    "games_count": 415
   },
   {
     "id": "647",
@@ -133,7 +133,7 @@
     "slug": "action-tps",
     "parent": "Экшены",
     "is_retro": false,
-    "games_count": 287
+    "games_count": 288
   },
   {
     "id": "2227",

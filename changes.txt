@@ -1,20 +1,53 @@
-=== Изменения базы pc-games: 2026-12-22 02:07:05 ===
-Всего игр в базе: 5543
-Добавлено новых: 4
-Обновлено раздач: 7
+=== Изменения базы pc-games: 2026-12-23 02:01:32 ===
+Всего игр в базе: 5556
+Добавлено новых: 13
+Обновлено раздач: 32
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Ролевые игры] Quasimorph (2.8 GB) - t=6889262
-  + [Приключения и квесты] SpaceVenture (902.7 MB) - t=6688772
-  + [Приключения и квесты] Pubes / Волосы с писюна (2.37 GB) - t=6955766
-  + [Приключения и квесты] Forsaken Realms: Vahrin's Call (6.56 GB) - t=6887632
+  + [Новинки] Fire Up the Stadium (302.8 MB) - t=6955647
+  + [Новинки] I Found A Vault Full Of Gems So Now I'm Stealing Every Single One (171.9 MB) - t=6955646
+  + [Экшены от третьего лица] Ancestors: The Humankind Odyssey (7.65 GB) - t=6956005
+  + [Стратегии в реальном времени] Imperium (3.96 GB) - t=6956107
+  + [Приключения и квесты] Unboxing: 1-bit Paradox (468.2 MB) - t=6956080
+  + [Симуляторы] Car Mechanic Simulator 2021 (25.25 GB) - t=6956144
+  + [Симуляторы] Lebamap (5.86 GB) - t=6956100
+  + [Симуляторы] Video Game Menu: The Game (686.3 MB) - t=6956052
+  + [Симуляторы] Dragon's Treasure Tidy Up (4.06 GB) - t=6956051
+  + [Симуляторы] Dejinochi (106.4 MB) - t=6956050
+  + [Симуляторы] Cat Caffeine (237.6 MB) - t=6956049
+  + [Аркады] Marque and Reprisal (264.5 MB) - t=6956339
+  + [Аркады] Huntdown: Overtime (5.49 GB) - t=6858391
 
 --- Обновлённые раздачи ---
-  ~ [Ролевые игры] Warhammer 40,000: Rogue Trader (44.67 GB) - t=6293603
-  ~ [Ролевые игры] Frosthaven (29.62 GB) - t=6923119
-  ~ [Ролевые игры] Expeditions: Samurai (7.04 GB) - t=6892229
-  ~ [Приключения и квесты] Storyteller (2.49 GB) - t=6942872
-  ~ [Приключения и квесты] Silver Pines (6.7 GB) - t=6920002
-  ~ [Приключения и квесты] Nivalis Nights (29.06 GB) - t=6915847
-  ~ [Логические игры] 100% Orange Juice (2.23 GB) - t=6910426
+  ~ [Новинки] Horse Racing Manager (860.7 MB) - t=6896896
+  ~ [Симуляторы] Galaxy Unwritten (59.74 GB) - t=6955030
+  ~ [Экшены от третьего лица] The Black Ice (13.07 GB) - t=6764069
+  ~ [Экшены от третьего лица] Stonemachia (11.29 GB) - t=6863301
+  ~ [Экшены от третьего лица] R.I.P. - Reincarnation Insurance Program (11.72 GB) - t=6808070
+  ~ [Экшены от третьего лица] Occupy Mars: The Game (15.09 GB) - t=6809953
+  ~ [Экшены от третьего лица] Icarus (50.04 GB) - t=6590097
+  ~ [Экшены от третьего лица] From Space (4.92 GB) - t=6279035
+  ~ [Экшены от первого лица] Valor Mortis (44.72 GB) - t=6922357
+  ~ [Экшены от первого лица] Total Conflict: Resistance (32.66 GB) - t=6355889
+  ~ [Экшены от первого лица] Serious Sam: Shatterverse (6.84 GB) - t=6902460
+  ~ [Экшены от первого лица] Pax Autocratica (29.21 GB) - t=6893495
+  ~ [Экшены от первого лица] Killer Bean (18.35 GB) - t=6868758
+  ~ [Экшены от первого лица] Ground Branch (41.03 GB) - t=6883022
+  ~ [Ролевые игры] Dysplaced (3.5 GB) - t=6826385
+  ~ [Стратегии в реальном времени] Strategos (15.65 GB) - t=6806646
+  ~ [Стратегии в реальном времени] Kaiserpunk (12.54 GB) - t=6665267
+  ~ [Пошаговые стратегии] Menace (12.33 GB) - t=6812699
+  ~ [Пошаговые стратегии] Heroes of Might and Magic: Olden Era (7.03 GB) - t=6689111
+  ~ [Пошаговые стратегии] Galactic Civilizations IV (4) (32.07 GB) - t=6208328
+  ~ [Симуляторы] Nuclear Option (3.84 GB) - t=6457658
+  ~ [Симуляторы] Wreckfest 2 (18.98 GB) - t=6664869
+  ~ [Симуляторы] Surviving Mars: Relaunched (10.54 GB) - t=6770998
+  ~ [Симуляторы] Solarpunk (819 MB) - t=6868332
+  ~ [Симуляторы] Quarantine Zone: The Last Check (18.93 GB) - t=6801439
+  ~ [Симуляторы] Iron Nest: Heavy Turret Simulator (3.7 GB) - t=6891682
+  ~ [Симуляторы] Inzoi (39.26 GB) - t=6668672
+  ~ [Симуляторы] Graveyard Keeper 2 (1.37 GB) - t=6912460
+  ~ [Симуляторы] Car Flipper (12.48 GB) - t=6945488
+  ~ [Хорроры] R.E.P.O. (891.9 MB) - t=6658634
+  ... и ещё 2 раздач
