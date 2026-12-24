@@ -1,53 +1,27 @@
-=== Изменения базы pc-games: 2026-12-23 02:01:32 ===
-Всего игр в базе: 5556
-Добавлено новых: 13
-Обновлено раздач: 32
+=== Изменения базы pc-games: 2026-12-24 02:01:29 ===
+Всего игр в базе: 5564
+Добавлено новых: 8
+Обновлено раздач: 10
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Fire Up the Stadium (302.8 MB) - t=6955647
-  + [Новинки] I Found A Vault Full Of Gems So Now I'm Stealing Every Single One (171.9 MB) - t=6955646
-  + [Экшены от третьего лица] Ancestors: The Humankind Odyssey (7.65 GB) - t=6956005
-  + [Стратегии в реальном времени] Imperium (3.96 GB) - t=6956107
-  + [Приключения и квесты] Unboxing: 1-bit Paradox (468.2 MB) - t=6956080
-  + [Симуляторы] Car Mechanic Simulator 2021 (25.25 GB) - t=6956144
-  + [Симуляторы] Lebamap (5.86 GB) - t=6956100
-  + [Симуляторы] Video Game Menu: The Game (686.3 MB) - t=6956052
-  + [Симуляторы] Dragon's Treasure Tidy Up (4.06 GB) - t=6956051
-  + [Симуляторы] Dejinochi (106.4 MB) - t=6956050
-  + [Симуляторы] Cat Caffeine (237.6 MB) - t=6956049
-  + [Аркады] Marque and Reprisal (264.5 MB) - t=6956339
-  + [Аркады] Huntdown: Overtime (5.49 GB) - t=6858391
+  + [Новинки] Fear Not: Christmas Night (2.79 GB) - t=6956428
+  + [Новинки] The Story of Mikagoyama (1.64 GB) - t=6956541
+  + [Пошаговые стратегии] Decisive Campaigns: Twilight In The East (714.6 MB) - t=6956642
+  + [Пошаговые стратегии] Void War (356.7 MB) - t=6956637
+  + [Пошаговые стратегии] Spin Cycle / Отмывочная (698 MB) - t=6956377
+  + [Симуляторы] Museologist: Tidy Up the Museum! (2.43 GB) - t=6956725
+  + [Симуляторы] We Are Football 2027 (2.11 GB) - t=6913569
+  + [Аркады] Mud and Blood (1.7 GB) - t=6956635
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Horse Racing Manager (860.7 MB) - t=6896896
-  ~ [Симуляторы] Galaxy Unwritten (59.74 GB) - t=6955030
-  ~ [Экшены от третьего лица] The Black Ice (13.07 GB) - t=6764069
-  ~ [Экшены от третьего лица] Stonemachia (11.29 GB) - t=6863301
-  ~ [Экшены от третьего лица] R.I.P. - Reincarnation Insurance Program (11.72 GB) - t=6808070
-  ~ [Экшены от третьего лица] Occupy Mars: The Game (15.09 GB) - t=6809953
-  ~ [Экшены от третьего лица] Icarus (50.04 GB) - t=6590097
-  ~ [Экшены от третьего лица] From Space (4.92 GB) - t=6279035
-  ~ [Экшены от первого лица] Valor Mortis (44.72 GB) - t=6922357
-  ~ [Экшены от первого лица] Total Conflict: Resistance (32.66 GB) - t=6355889
-  ~ [Экшены от первого лица] Serious Sam: Shatterverse (6.84 GB) - t=6902460
-  ~ [Экшены от первого лица] Pax Autocratica (29.21 GB) - t=6893495
-  ~ [Экшены от первого лица] Killer Bean (18.35 GB) - t=6868758
-  ~ [Экшены от первого лица] Ground Branch (41.03 GB) - t=6883022
-  ~ [Ролевые игры] Dysplaced (3.5 GB) - t=6826385
-  ~ [Стратегии в реальном времени] Strategos (15.65 GB) - t=6806646
-  ~ [Стратегии в реальном времени] Kaiserpunk (12.54 GB) - t=6665267
-  ~ [Пошаговые стратегии] Menace (12.33 GB) - t=6812699
-  ~ [Пошаговые стратегии] Heroes of Might and Magic: Olden Era (7.03 GB) - t=6689111
-  ~ [Пошаговые стратегии] Galactic Civilizations IV (4) (32.07 GB) - t=6208328
-  ~ [Симуляторы] Nuclear Option (3.84 GB) - t=6457658
-  ~ [Симуляторы] Wreckfest 2 (18.98 GB) - t=6664869
-  ~ [Симуляторы] Surviving Mars: Relaunched (10.54 GB) - t=6770998
-  ~ [Симуляторы] Solarpunk (819 MB) - t=6868332
-  ~ [Симуляторы] Quarantine Zone: The Last Check (18.93 GB) - t=6801439
-  ~ [Симуляторы] Iron Nest: Heavy Turret Simulator (3.7 GB) - t=6891682
-  ~ [Симуляторы] Inzoi (39.26 GB) - t=6668672
-  ~ [Симуляторы] Graveyard Keeper 2 (1.37 GB) - t=6912460
+  ~ [Новинки] Dropnauts (501.7 MB) - t=6952814
+  ~ [Экшены от первого лица] The Last Salvage Squad / 最終回収SQUAD (239.2 MB) - t=6872394
+  ~ [Пошаговые стратегии] Pluto (498.1 MB) - t=6828262
+  ~ [Симуляторы] Deconstruction Simulator (10.82 GB) - t=6897427
+  ~ [Новинки] Saloon Simulator (9.77 GB) - t=6934065
+  ~ [Симуляторы] Moon Sweepers (706.5 MB) - t=6928476
   ~ [Симуляторы] Car Flipper (12.48 GB) - t=6945488
-  ~ [Хорроры] R.E.P.O. (891.9 MB) - t=6658634
-  ... и ещё 2 раздач
+  ~ [Хорроры] The Classrooms (18.65 GB) - t=6930060
+  ~ [Аркады] Hatsune Miku: Project DIVA Mega Mix+ (32.79 GB) - t=6954700
+  ~ [Квесты в стиле Поиск предметов] Lost and Found Co. (1.59 GB) - t=6827987
