@@ -1,27 +1,35 @@
-=== Изменения базы pc-games: 2026-12-24 02:01:29 ===
-Всего игр в базе: 5564
-Добавлено новых: 8
-Обновлено раздач: 10
+=== Изменения базы pc-games: 2026-12-25 02:01:26 ===
+Всего игр в базе: 5579
+Добавлено новых: 15
+Обновлено раздач: 11
 Дообогащено метаданными: 100
 
 --- Новые раздачи [portable] ---
-  + [Новинки] Fear Not: Christmas Night (2.79 GB) - t=6956428
-  + [Новинки] The Story of Mikagoyama (1.64 GB) - t=6956541
-  + [Пошаговые стратегии] Decisive Campaigns: Twilight In The East (714.6 MB) - t=6956642
-  + [Пошаговые стратегии] Void War (356.7 MB) - t=6956637
-  + [Пошаговые стратегии] Spin Cycle / Отмывочная (698 MB) - t=6956377
-  + [Симуляторы] Museologist: Tidy Up the Museum! (2.43 GB) - t=6956725
-  + [Симуляторы] We Are Football 2027 (2.11 GB) - t=6913569
-  + [Аркады] Mud and Blood (1.7 GB) - t=6956635
+  + [Новинки] Gallows Tide (1.04 GB) - t=6956886
+  + [Новинки] Breeder Protocol (1.5 GB) - t=6956888
+  + [Новинки] Coven of Thorns (851.5 MB) - t=6956889
+  + [Новинки] Story of The Needle In a Haystack (1.21 GB) - t=6956890
+  + [Новинки] Just Shovel IT! (2.06 GB) - t=6956894
+  + [Новинки] Just Place It: Tidy Up the Cozy House (3.83 GB) - t=6956897
+  + [Новинки] Meat Engine (1.24 GB) - t=6956898
+  + [Новинки] 1,000,000 Zombies (402.3 MB) - t=6956893
+  + [Новинки] Age of Water (16.76 GB) - t=6956921
+  + [Ролевые игры] Honkai Impact 3rd (31.83 GB) - t=6100548
+  + [Симуляторы] Tower Networking Inc. (690 MB) - t=6910734
+  + [Аркады] Touhou Makuka Sai ~ Fantastic Danmaku Festival Part III (886.8 MB) - t=6749544
+  + [Аркады] Fading Afternoon (690.2 MB) - t=6409483
+  + [Старые игры (Экшены)] Serious Sam HD: The Second Encounter (3.02 GB) - t=6957191
+  + [Старые игры (Экшены)] Serious Sam HD: The First Encounter (1.1 GB) - t=6957189
 
 --- Обновлённые раздачи ---
-  ~ [Новинки] Dropnauts (501.7 MB) - t=6952814
-  ~ [Экшены от первого лица] The Last Salvage Squad / 最終回収SQUAD (239.2 MB) - t=6872394
-  ~ [Пошаговые стратегии] Pluto (498.1 MB) - t=6828262
-  ~ [Симуляторы] Deconstruction Simulator (10.82 GB) - t=6897427
-  ~ [Новинки] Saloon Simulator (9.77 GB) - t=6934065
-  ~ [Симуляторы] Moon Sweepers (706.5 MB) - t=6928476
-  ~ [Симуляторы] Car Flipper (12.48 GB) - t=6945488
-  ~ [Хорроры] The Classrooms (18.65 GB) - t=6930060
-  ~ [Аркады] Hatsune Miku: Project DIVA Mega Mix+ (32.79 GB) - t=6954700
-  ~ [Квесты в стиле Поиск предметов] Lost and Found Co. (1.59 GB) - t=6827987
+  ~ [Экшены от первого лица] EXD - Extra Dimensional (20.86 GB) - t=6880371
+  ~ [Стратегии в реальном времени] Citystate Metropolis (4.35 GB) - t=6950060
+  ~ [Стратегии в реальном времени] Fallout Shelter (751.6 MB) - t=6808910
+  ~ [Пошаговые стратегии] Dominions 5 - Warriors of the Faith (592.5 MB) - t=6890715
+  ~ [Пошаговые стратегии] Void War (412.7 MB) - t=6956637
+  ~ [Приключения и квесты] Kindergarten 3 (101.4 MB) - t=6711979
+  ~ [Приключения и квесты] Arctic Drive (7.69 GB) - t=6943267
+  ~ [Новинки] Code Market (156.4 MB) - t=6938974
+  ~ [Симуляторы] FPV Military Kamikaze Drone Simulator (4.74 GB) - t=6949967
+  ~ [Симуляторы] PC Cafe Simulator (10.27 GB) - t=6935715
+  ~ [Симуляторы] Probably Stolen - Cyberpunk Shopkeeper Sim (1.05 GB) - t=6929299
